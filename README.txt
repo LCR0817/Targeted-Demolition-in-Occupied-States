@@ -1,0 +1,59 @@
+﻿占领区定向拆除 1.0.0  |  Victoria 3 1.15.*  |  简体中文单人模式
+将 dob_transfer_test.mod 和同名文件夹放在用户文档的 Victoria 3/mod 中。沿用旧版目录，启动器应只启用这一版。停用原战时拆除、产权预览、法律实验和其他覆盖 right_click_menu.gui 或 building_details_panel.gui 的 Mod。升级前请先在旧版结束未完成的转让。新版本不会替你撤回旧转让。
+
+先另存并暂停游戏。在己方参与占领且与州所有国交战的地区右击建筑，选择“占领区定向拆除”。在左侧选一位持有人，点击右侧数字键输入拆除数量，可用“清零”重新输入。“全部”只代表这条产权。确认前检查持有人和剩余等级。若拆除数等于建筑总等级，将显示整栋拆除警告。确认一次即提交，无法撤销。
+确认后对比总等级与各项持股。若明细尚未更新，请关闭重开，必要时推进一天再核对。结果异常时请读档，切勿重复提交。当天换目标请重新选择。跨日后临时输入失效。
+
+实现方式
+对已有建筑仅写所选产权的剩余等级，不另建政府持股，不再调用缩减。假设持股为公司 10、金融区 2、本国政府 3，选公司输入 4，预期变为 6、2、3，总等级由 15 变为 11。未在游戏内验证所有产权类型、清零及拆除最后一级时的行为。首用请用存档副本。
+
+支持范围
+本国、交战国、第三国持股均可选择。支持政府、公司总部、金融区、庄园和劳动力。无法明确指向所选产权的分部不提交。无持有等级上限，输入数量不得超过所选行的实际持股。
+1.15 的产权参数要求固定整数，部分拆除可写入的剩余等级仍受脚本表覆盖范围影响。公司和政府预置 0 至 1000，金融区预置 0 至 9，庄园及劳动力预置 0 至 4。下列持有人所在地区的后三类扩充至 100。缺少准确数值时不执行，也不会取近似值或改拆其他产权。所有已覆盖组合均提供剩余 0 的分支。
+STATE_KIEV, STATE_YAROSLAVL, STATE_VOLOGDA, STATE_KOSTROMA, STATE_KUBAN, STATE_CHERNIHIV, STATE_MOSCOW, STATE_INGRIA, STATE_ASTRAKHAN, STATE_AKMOLINSK, STATE_MOGILEV, STATE_ROSTOV, STATE_NIZHNY_NOVGOROD
+
+支持的建筑
+building_food_industry
+building_textile_mill
+building_furniture_manufactory
+building_glassworks
+building_tooling_workshop
+building_paper_mill
+building_chemical_plant
+building_steel_mill
+building_motor_industry
+building_electrics_industry
+building_munition_plant
+building_arms_industry
+building_artillery_foundry
+building_logging_camp
+building_coal_mine
+building_iron_mine
+building_lead_mine
+building_sulfur_mine
+building_gold_mine
+building_wheat_farm
+building_rye_farm
+building_maize_farm
+building_livestock_ranch
+building_cotton_plantation
+building_sugar_plantation
+building_tobacco_plantation
+building_tea_plantation
+building_coffee_plantation
+building_opium_plantation
+building_rubber_plantation
+building_rice_farm
+building_millet_farm
+building_vineyard
+building_dye_plantation
+building_banana_plantation
+building_silk_plantation
+building_fishing_wharf
+building_whaling_station
+building_oil_rig
+building_explosives_factory
+building_synthetics_plant
+building_shipyard
+building_automotive_industry
+building_power_plant

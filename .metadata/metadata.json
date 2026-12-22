@@ -1,0 +1,12 @@
+{
+  "name": "占领区定向拆除",
+  "id": "",
+  "version": "1.0.0",
+  "supported_game_version": "1.15.*",
+  "tags": [],
+  "relationships": [],
+  "short_description": "选择占领区建筑的持有人，输入等级并确认拆除。单机使用，支持第三国持股。",
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}

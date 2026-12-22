@@ -1,0 +1,796 @@
+﻿dob4_supported = {
+    scope = building
+    is_valid = { dob4_eligible_type = yes level >= 1 }
+}
+dob4_editing = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes }
+}
+dob4_positive = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_valid_input = yes }
+}
+dob4_whole = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_valid_input = yes var:dob4_amount = var:dob4_snapshot }
+}
+dob4_success = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { has_variable = dob4_success var:dob4_target = scope:d4_building }
+}
+dob4_uncertain = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { has_variable = dob4_uncertain var:dob4_target = scope:d4_building }
+}
+dob4_digit_0 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 0 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 0 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 0 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_1 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 1 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 1 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 1 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_2 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 2 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 2 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 2 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_3 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 3 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 3 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 3 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_4 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 4 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 4 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 4 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_5 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 5 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 5 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 5 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_6 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 6 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 6 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 6 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_7 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 7 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 7 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 7 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_8 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 8 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 8 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 8 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_digit_9 = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 9 } }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes var:dob4_initial >= { value = var:dob4_amount multiply = 10 add = 9 } }
+            change_variable = { name = dob4_amount multiply = 10 }
+            change_variable = { name = dob4_amount add = 9 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_all = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes }
+            set_variable = { name = dob4_amount value = var:dob4_initial days = 1 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_reset = {
+    scope = country
+    saved_scopes = { d4_building }
+    is_valid = { dob4_editing = yes }
+    effect = {
+        if = {
+            limit = { dob4_editing = yes }
+            set_variable = { name = dob4_amount value = 0 days = 1 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_pick_firm = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_company }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_company
+    exists = scope:d4_company.type }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_company
+    exists = scope:d4_company.type }
+            if = { limit = { has_variable = dob4_success } remove_variable = dob4_success }
+            if = { limit = { has_variable = dob4_uncertain } remove_variable = dob4_uncertain }
+            set_variable = { name = dob4_target value = scope:d4_building days = 1 }
+            set_variable = { name = dob4_nation value = scope:d4_country days = 1 }
+            set_variable = { name = dob4_initial value = scope:d4_n days = 1 }
+            set_variable = { name = dob4_snapshot value = scope:d4_building.level days = 1 }
+            set_variable = { name = dob4_edit value = 1 days = 1 }
+            set_variable = { name = dob4_source_firm value = scope:d4_company days = 1 }
+            set_variable = { name = dob4_amount value = 0 days = 1 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_check_firm = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_company d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_company
+    exists = scope:d4_company.type
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 1
+    var:dob4_source_firm = scope:d4_company
+    dob4_live = yes }
+}
+dob4_confirm_firm = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_company d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_company
+    exists = scope:d4_company.type
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 1
+    var:dob4_source_firm = scope:d4_company
+    dob4_live = yes
+    dob4_result_firm = yes }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_company
+    exists = scope:d4_company.type
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 1
+    var:dob4_source_firm = scope:d4_company
+    dob4_live = yes
+    dob4_result_firm = yes }
+            remove_variable = dob4_edit
+            set_variable = { name = dob4_expected value = var:dob4_snapshot days = 1 }
+            change_variable = { name = dob4_expected subtract = var:dob4_amount }
+            scope:d4_building = { dob4_apply_firm = yes }
+            if = { limit = { exists = scope:d4_building scope:d4_building = { level = root.var:dob4_expected } }
+            set_variable = { name = dob4_success value = 1 days = 1 }
+            }
+            else = {
+            set_variable = { name = dob4_uncertain value = 1 days = 1 }
+            }
+        }
+    }
+}
+dob4_pick_gov = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_country }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_country }
+            if = { limit = { has_variable = dob4_success } remove_variable = dob4_success }
+            if = { limit = { has_variable = dob4_uncertain } remove_variable = dob4_uncertain }
+            set_variable = { name = dob4_target value = scope:d4_building days = 1 }
+            set_variable = { name = dob4_nation value = scope:d4_country days = 1 }
+            set_variable = { name = dob4_initial value = scope:d4_n days = 1 }
+            set_variable = { name = dob4_snapshot value = scope:d4_building.level days = 1 }
+            set_variable = { name = dob4_edit value = 2 days = 1 }
+            set_variable = { name = dob4_amount value = 0 days = 1 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_check_gov = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_country
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 2
+    dob4_live = yes }
+}
+dob4_confirm_gov = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_country
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 2
+    dob4_live = yes
+    dob4_result_gov = yes }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_country
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 2
+    dob4_live = yes
+    dob4_result_gov = yes }
+            remove_variable = dob4_edit
+            set_variable = { name = dob4_expected value = var:dob4_snapshot days = 1 }
+            change_variable = { name = dob4_expected subtract = var:dob4_amount }
+            scope:d4_building = { dob4_apply_gov = yes }
+            if = { limit = { exists = scope:d4_building scope:d4_building = { level = root.var:dob4_expected } }
+            set_variable = { name = dob4_success value = 1 days = 1 }
+            }
+            else = {
+            set_variable = { name = dob4_uncertain value = 1 days = 1 }
+            }
+        }
+    }
+}
+dob4_pick_bank = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_financial_district } }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_financial_district } }
+            if = { limit = { has_variable = dob4_success } remove_variable = dob4_success }
+            if = { limit = { has_variable = dob4_uncertain } remove_variable = dob4_uncertain }
+            set_variable = { name = dob4_target value = scope:d4_building days = 1 }
+            set_variable = { name = dob4_nation value = scope:d4_country days = 1 }
+            set_variable = { name = dob4_initial value = scope:d4_n days = 1 }
+            set_variable = { name = dob4_snapshot value = scope:d4_building.level days = 1 }
+            set_variable = { name = dob4_edit value = 3 days = 1 }
+            set_variable = { name = dob4_source_holder value = scope:d4_holder days = 1 }
+            set_variable = { name = dob4_amount value = 0 days = 1 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_check_bank = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_financial_district }
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 3
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes }
+}
+dob4_confirm_bank = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_financial_district }
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 3
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes
+    dob4_result_bank = yes }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_financial_district }
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 3
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes
+    dob4_result_bank = yes }
+            remove_variable = dob4_edit
+            set_variable = { name = dob4_expected value = var:dob4_snapshot days = 1 }
+            change_variable = { name = dob4_expected subtract = var:dob4_amount }
+            scope:d4_building = { dob4_apply_bank = yes }
+            if = { limit = { exists = scope:d4_building scope:d4_building = { level = root.var:dob4_expected } }
+            set_variable = { name = dob4_success value = 1 days = 1 }
+            }
+            else = {
+            set_variable = { name = dob4_uncertain value = 1 days = 1 }
+            }
+        }
+    }
+}
+dob4_pick_manor = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_manor_house } }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_manor_house } }
+            if = { limit = { has_variable = dob4_success } remove_variable = dob4_success }
+            if = { limit = { has_variable = dob4_uncertain } remove_variable = dob4_uncertain }
+            set_variable = { name = dob4_target value = scope:d4_building days = 1 }
+            set_variable = { name = dob4_nation value = scope:d4_country days = 1 }
+            set_variable = { name = dob4_initial value = scope:d4_n days = 1 }
+            set_variable = { name = dob4_snapshot value = scope:d4_building.level days = 1 }
+            set_variable = { name = dob4_edit value = 4 days = 1 }
+            set_variable = { name = dob4_source_holder value = scope:d4_holder days = 1 }
+            set_variable = { name = dob4_amount value = 0 days = 1 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_check_manor = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_manor_house }
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 4
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes }
+}
+dob4_confirm_manor = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_manor_house }
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 4
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes
+    dob4_result_manor = yes }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = { is_building_type = building_manor_house }
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 4
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes
+    dob4_result_manor = yes }
+            remove_variable = dob4_edit
+            set_variable = { name = dob4_expected value = var:dob4_snapshot days = 1 }
+            change_variable = { name = dob4_expected subtract = var:dob4_amount }
+            scope:d4_building = { dob4_apply_manor = yes }
+            if = { limit = { exists = scope:d4_building scope:d4_building = { level = root.var:dob4_expected } }
+            set_variable = { name = dob4_success value = 1 days = 1 }
+            }
+            else = {
+            set_variable = { name = dob4_uncertain value = 1 days = 1 }
+            }
+        }
+    }
+}
+dob4_pick_workforce = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = scope:d4_building }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = scope:d4_building }
+            if = { limit = { has_variable = dob4_success } remove_variable = dob4_success }
+            if = { limit = { has_variable = dob4_uncertain } remove_variable = dob4_uncertain }
+            set_variable = { name = dob4_target value = scope:d4_building days = 1 }
+            set_variable = { name = dob4_nation value = scope:d4_country days = 1 }
+            set_variable = { name = dob4_initial value = scope:d4_n days = 1 }
+            set_variable = { name = dob4_snapshot value = scope:d4_building.level days = 1 }
+            set_variable = { name = dob4_edit value = 5 days = 1 }
+            set_variable = { name = dob4_source_holder value = scope:d4_holder days = 1 }
+            set_variable = { name = dob4_amount value = 0 days = 1 }
+            set_variable = { name = dob4_remain value = var:dob4_initial days = 1 }
+            change_variable = { name = dob4_remain subtract = var:dob4_amount }
+        }
+    }
+}
+dob4_check_workforce = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = scope:d4_building
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 5
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes }
+}
+dob4_confirm_workforce = {
+    scope = country
+    saved_scopes = { d4_building d4_country d4_n d4_holder d4_occupier d4_share }
+    is_valid = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = scope:d4_building
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 5
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes
+    dob4_result_workforce = yes }
+    effect = {
+        if = {
+            limit = { is_player = yes
+    exists = scope:d4_building
+    exists = scope:d4_country
+    scope:d4_n >= 1
+    scope:d4_building = {
+        dob4_eligible_type = yes
+        level >= scope:d4_n
+        state.owner = { has_war_with = root }
+    }
+    exists = scope:d4_holder
+    scope:d4_holder.state.owner = scope:d4_country
+    scope:d4_holder = scope:d4_building
+    dob4_valid_input = yes
+    var:dob4_target = scope:d4_building
+    var:dob4_nation = scope:d4_country
+    var:dob4_initial = scope:d4_n
+    var:dob4_edit = 5
+    var:dob4_source_holder = scope:d4_holder
+    dob4_live = yes
+    dob4_result_workforce = yes }
+            remove_variable = dob4_edit
+            set_variable = { name = dob4_expected value = var:dob4_snapshot days = 1 }
+            change_variable = { name = dob4_expected subtract = var:dob4_amount }
+            scope:d4_building = { dob4_apply_workforce = yes }
+            if = { limit = { exists = scope:d4_building scope:d4_building = { level = root.var:dob4_expected } }
+            set_variable = { name = dob4_success value = 1 days = 1 }
+            }
+            else = {
+            set_variable = { name = dob4_uncertain value = 1 days = 1 }
+            }
+        }
+    }
+}
